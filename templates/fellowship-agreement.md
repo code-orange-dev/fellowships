@@ -33,7 +33,7 @@ Pre-approved expenses (travel, venues, hardware) will be reimbursed upon receipt
 ## 3. What the Fellow Agrees To
 
 - Submit a monthly work report by the 5th of each month
-- Participate in weekly mentor calls (developer track) or maintain scheduled activities (educator track)
+- Participate in monthly mentor calls (developer track) or maintain scheduled activities (educator track)
 - Attend bi-weekly cohort syncs with other fellows
 - Participate in a mid-term review (Month 3) and final review (Month 6)
 - Release all fellowship work under an approved open-source license (CC0, MIT, Apache 2.0, or the target project's license)

@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you! Mentoring means a 30-60 minute weekly call with one fellow and timely feedback on their PRs. Prefer email? Write to hello@codeorange.dev instead.
+        Thank you! Mentoring means a 30-60 minute monthly call with one fellow and timely feedback on their PRs. Prefer email? Write to hello@codeorange.dev instead.
   - type: input
     id: project
     attributes:

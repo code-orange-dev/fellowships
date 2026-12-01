@@ -11,7 +11,7 @@
 | **Stipend** | $512/month, paid monthly on reliable rails |
 | **Duration** | 6 months, extendable for proven contributors |
 | **Commitment** | 10-15 focused hours per week, alongside any day job |
-| **Support** | Named mentor, weekly call, PR review within ~48h |
+| **Support** | Named mentor, monthly call, PR review within ~48h |
 | **Community** | Bi-weekly fellow sync, Code Orange Discord, optional Bali hub access |
 | **Outcome** | 6+ PRs merged, one grant application submitted, path to independent FOSS work |
 
@@ -44,7 +44,7 @@ Fastest path in: open at least one PR to your target project *before* applying.
 
 - **6+ PRs opened, ~3-4+ merged** to your target project over 6 months (merges depend on maintainers; quality and consistency are what you control)
 - **Weekly public status update** - short blog post, Nostr note, or GitHub discussion thread. This is non-negotiable: it is our proof of work and your professional footprint
-- **Weekly mentor call** - show up prepared; escalate honestly when blocked for more than a week
+- **Monthly mentor call** - show up prepared; escalate honestly when blocked for more than a week
 - **Monthly report** by the 5th ([template](../templates/monthly-report.md))
 - **Reviews, not just code** - from Month 4, review other contributors' PRs regularly
 - **One knowledge-transfer artifact** - a blog post, workshop, or curriculum improvement teaching what you learned. This is how one fellow compounds into ten future students
