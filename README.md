@@ -96,7 +96,7 @@ Something else? If it is Bitcoin or Nostr and open source, propose it.
 Every fellow needs a mentor before they start, so **mentors are what unlock new seats**.
 
 - **Who:** an active contributor or maintainer of a Bitcoin or Nostr project.
-- **Ask:** a 30-60 minute call each week with your fellow and timely feedback on their PRs, for the length of the fellowship.
+- **Ask:** a 30-60 minute call each month with your fellow and timely feedback on their PRs, for the length of the fellowship.
 - **What you get:** a prepared, motivated contributor on your project, and a say in who we accept.
 
 Interested? [Open a mentor issue](https://github.com/code-orange-dev/fellowships/issues/new?template=mentor-interest.yml) or email **hello@codeorange.dev**.
