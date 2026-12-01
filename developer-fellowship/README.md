@@ -20,11 +20,11 @@ There's no classroom. You're an open-source contributor working on a real projec
 
 **Tuesday-Thursday:** Write code. Read code. Push code. The bulk of your time is heads-down contribution to your project.
 
-**Wednesday:** 30-60 minute call with your mentor. Discuss architecture, review strategy, debug together, talk through what's blocking you.
-
 **Friday:** Review day. Read and comment on at least one PR from another contributor. Code review is half the job in Bitcoin FOSS - it's how you build reputation and understand the codebase.
 
 **Saturday (optional):** Drop into the Code Orange weekly session in Bali, or join remotely. Present what you're working on. Get feedback from peers.
+
+**Once a month:** 30-60 minute call with your mentor. Discuss architecture, review strategy, debug together, talk through what's blocking you.
 
 ---
 
@@ -80,7 +80,7 @@ Our focus is **privacy and wallet infrastructure** - that's where Code Orange ha
 
 ## Mentorship
 
-Every developer fellow gets a mentor: someone who actively contributes to the project you're working on (or one closely related). They commit to a weekly call and timely PR reviews for the full 6 months.
+Every developer fellow gets a mentor: someone who actively contributes to the project you're working on (or one closely related). They commit to a monthly call and timely PR reviews for the full 6 months.
 
 We find mentors through our network of Bitcoin FOSS contributors, past guest speakers, and the broader community. If you already have a relationship with a project maintainer, include that in your application - it strengthens your case significantly.
 
@@ -89,7 +89,7 @@ We find mentors through our network of Bitcoin FOSS contributors, past guest spe
 ## What We Expect From You
 
 - **Weekly standup** every Monday and a **monthly work report** by the 5th of each month, both on your [fellow dashboard](https://codeorange.dev/fellowships/me) (see [template](../templates/monthly-report.md)). PRs merged, PRs raised, PRs reviewed, what's next.
-- **Weekly mentor call**. Show up prepared.
+- **Monthly mentor call**. Show up prepared.
 - **Bi-weekly cohort sync**. Share progress with the other fellows.
 - **Community participation**. Attend Code Orange sessions when possible. Help newer learners.
 - **Professionalism**. You represent yourself and Code Orange in public project discussions. Be thoughtful. Be kind. Ship good code.

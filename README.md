@@ -66,8 +66,8 @@ Many developers who finish a study cohort stop before they become regular contri
 | **Before you apply** | Do the learning, open at least one PR or real review on your project, write a 6-month plan |
 | **Apply** | Readiness check + form at [codeorange.dev/fellowships/apply](https://codeorange.dev/fellowships/apply). Short call, 20-minute PR walkthrough, reference check |
 | **Month 1** | Meet your mentor, lock the plan, first PR in |
-| **Every week** | Monday check-in on your dashboard, mentor call, at least one review of someone else's PR |
-| **Every month** | Short report on your dashboard (it is also your invoice). Highlights go on your public proof-of-work page |
+| **Every week** | Monday check-in on your dashboard, at least one review of someone else's PR |
+| **Every month** | A 30-60 minute call with your mentor. Short report on your dashboard (it is also your invoice). Highlights go on your public proof-of-work page |
 | **Month 2, 4, 6** | Present your work at [Code Review Club](https://github.com/code-orange-dev/code-orange-dev/blob/main/privacy-contributor-program/REVIEW_CLUB.md) |
 | **Month 3** | Mid-point review: continue, adjust or stop ([rubric](shared/evaluation-rubric.md)) |
 | **Month 6** | Final demo, hand-off notes, grant application drafted with our help |

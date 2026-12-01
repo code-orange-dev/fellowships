@@ -92,10 +92,10 @@ You agree one milestone per month with your mentor in month 1. Defaults:
 | When | What | Where |
 |---|---|---|
 | Every Monday | 2-minute standup: did, next, blocked. Tick "I'd like help" to get a call. | Fellow dashboard |
-| Every week | 30–60 minute mentor call | Call |
 | Every Friday | Review a PR by someone else (at least 2 substantive reviews a month) | GitHub |
 | Every session | **Code Review Club:** join, and **present what you're building at least once every 2 months** (months 2, 4 and 6) | Discord |
 | 1st & 3rd Tuesday | **Privacy Track** sessions, 07:00 UTC · 15:00 UTC+8 | Discord |
+| Once a month | 30–60 minute mentor call | Call |
 | By the 5th | Monthly report: shipped, PRs, reviews, next. It's your invoice. | Fellow dashboard |
 | Month 3 & 6 | 45-minute check / 1-hour review | Call |
 
@@ -163,7 +163,7 @@ If being public about Bitcoin work puts you at real risk where you live, tell us
 ## 9. What you get
 
 - $512 a month in bitcoin for 6 months.
-- A mentor from your project or a close one, matched before you start, with a weekly call.
+- A mentor from your project or a close one, matched before you start, with a monthly call.
 - A fellow dashboard for standups, reports, milestones and payment history.
 - A public proof-of-work page.
 - A peer group of fellows, Code Review Club, the Privacy Track and the Code Orange community.
